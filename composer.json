@@ -1,0 +1,18 @@
+{
+    "name": "sgdi/sistema-gestao-documental",
+    "description": "Sistema de Gestão Documental Integrado",
+    "type": "project",
+    "require": {
+        "php": ">=7.4",
+        "phpmailer/phpmailer": "^6.5",
+        "tecnickcom/tcpdf": "^6.4",
+        "phpoffice/phpspreadsheet": "^1.23",
+        "vlucas/phpdotenv": "^5.4",
+        "chartjs/chart.js": "^4.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "SGDI\\": "src/"
+        }
+    }
+}
